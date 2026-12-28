@@ -101,12 +101,14 @@ flowchart LR
 
 ## 3D-Printed Enclosure
 
-The bin body and lid are 3D-printable. The STL/3MF files are in the [`stl/`](stl/) folder:
+The bin body and lid are 3D-printable. The STL files are in the [`stl/`](stl/) folder and the 3MF files (with slicer-ready print settings) in the [`3mf/`](3mf/) folder:
 
 | File | Part |
 | --- | --- |
 | `stl/bin_body.stl` | Main bin body (mount the load cell under the base) |
 | `stl/bin_lid.stl` | Lid, with cut-outs for the ultrasonic sensor and OLED |
+| `3mf/bin_body.3mf` | Same parts as 3MF projects with suggested print settings |
+| `3mf/bin_lid.3mf` | |
 
 Suggested print settings:
 
@@ -121,7 +123,7 @@ Assembly tips:
 - Mount the **load cell** between the bin base and a fixed frame, so the weight of the contents passes through it.
 - Keep the ESP32 and wiring accessible through the lid or a side hatch.
 
----
+>  **Note:** the lid's ultrasonic sensor mount  was designed for the exact HC-SR04 unit used in this build. Sensor dimensions vary slightly between manufacturers and clones, so you may need to adjust the cut-out in the STL/3MF file to fit your particular sensor. Measure your sensor and tweak the model in your CAD tool of choice (e.g. Tinkercad, Fusion 360, FreeCAD) before printing.
 
 ## Database Setup (Supabase)
 
@@ -263,6 +265,9 @@ smart-waste-monitoring/
 ├── stl/
 │   ├── bin_body.stl         # 3D-printable bin body
 │   └── bin_lid.stl          # 3D-printable lid
+├── 3mf/
+│   ├── bin_body.3mf         # Slicer-ready project (kept print settings)
+│   └── bin_lid.3mf
 └── README.md
 ```
 
