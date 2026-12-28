@@ -5,7 +5,7 @@ ESP32-based IoT waste monitoring system with Supabase and dashboard.
 An IoT smart waste bin that measures its fill level and weight, shows live status on an OLED display, reads its GPS location, and streams all readings to a cloud database every 5 seconds. A companion web app lets citizens find the nearest available bin and view statistics.
 
 <p align="center">
-  <img src="assets/smart-bin.jpg" alt="GreenWay Smart Bin prototype" width="500">
+  <img src="smart_bin.jpg" alt="GreenWay Smart Bin prototype" width="500">
 </p>
 
 **Live app:** https://lisbon-route-smart.lovable.app
@@ -270,8 +270,9 @@ smart-waste-monitoring/
 │   ├── bin_body.stl         # 3D-printable bin body
 │   └── bin_lid.stl          # 3D-printable lid
 ├── 3mf/
-│   ├── bin_body.3mf         # Slicer-ready project (kept print settings)
+│   ├── bin_body.3mf         
 │   └── bin_lid.3mf
+├── smart_bin.jpg            # Photo of the build
 └── README.md
 ```
 
